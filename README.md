@@ -45,19 +45,11 @@ cd TAW-2026-12-03_imie_nazwisko
 
 ## Krok 2. Utwórz projekt React o nazwie `projekt`
 
-Będąc w folderze sklonowanego repozytorium, wykonaj:
+Będąc w folderze sklonowanego repozytorium, utworz projekt.
 
-```bash
-npm create vite@latest projekt -- --template react
-```
 
-Jeśli instalator zada dodatkowe pytania, zatwierdź domyślne odpowiedzi. Następnie zainstaluj zależności i uruchom projekt:
 
-```bash
-cd projekt
-npm install
-npm run dev
-```
+
 
 Otwórz w przeglądarce adres wyświetlony w terminalu (zwykle `http://localhost:5173`). Serwer zatrzymasz skrótem `Ctrl + C`.
 
